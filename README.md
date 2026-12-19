@@ -13,9 +13,6 @@ How much should a house cost? One of the most obvious clues is its size, so I bu
 - [Workflow](#workflow)
 - [Results](#results)
 - [Project Structure](#project-structure)
-- [Limitations](#limitations)
-- [Future Enhancements](#future-enhancements)
-- [Author](#author)
 
 ---
 
